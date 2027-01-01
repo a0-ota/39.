@@ -3,7 +3,32 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import '../styles/global.css';
 const base = import.meta.env.BASE_URL;
 ---
-<BaseLayout title="ABOUT 39｜39（さく）">
-  <div class="shell"><header class="topbar"><a class="brand" href={base}>39<span>.</span><small>SAKU / LIFE EDITORIAL</small></a><nav class="nav"><a href={base}>HOME</a><a href={`${base}about/`}>ABOUT</a></nav></header>
-  <main class="article-wrap"><a class="back" href={base}>← HOME</a><h1>ABOUT 39</h1><div class="prose"><p>39（さく）は、30代からの暮らし・趣味・仕事・学びをテーマにしたライフスタイルメディアです。</p><p>気になったことを調べ、必要に応じて試し、自分なりに整理して記録します。読者が何度も調べ直したり、自分に合わない方法を繰り返したりしなくて済むように、選択の材料を届けることを目指しています。</p><p>買うこと、始めることだけでなく、買わないこと、やらないこと、やめることも大切な選択肢として扱います。</p><p class="note">このページは準備中の仮ページです。</p></div></main><footer class="footer"><span>© 2026 39. SAKU</span></footer></div>
+<BaseLayout title="ABOUT 39｜39（さく）" description="39（さく）のコンセプト、編集方針、運営について。">
+  <div class="shell">
+    <header class="topbar"><a class="brand" href={base}>39<span>.</span><small>SAKU / LIFE EDITORIAL</small></a><nav class="nav"><a href={base}>HOME</a><a href={`${base}about/`}>ABOUT</a></nav></header>
+    <main class="article-wrap">
+      <a class="back" href={base}>← HOME</a>
+      <h1>ABOUT 39</h1>
+      <div class="prose">
+        <p><strong>30代から、暮らしを少しずつ面白く。</strong></p>
+        <p>39（さく）は、暮らし・趣味・仕事・学びなど、日々の生活にまつわるテーマを取り上げるライフスタイルメディアです。</p>
+        <p>気になったことを調べ、必要に応じて試し、自分なりに整理して記録します。大きな変化や高価な道具を前提にするのではなく、今ある環境から小さく始められる選択肢を大切にします。</p>
+        <h2>編集方針</h2>
+        <h3>1. 調べたことと、試したことを分ける</h3>
+        <p>公的機関・公式資料・専門機関などの情報を確認し、調査で分かったことと、運営者が実際に試した感想を区別して紹介します。体験していないことを体験談として掲載しません。</p>
+        <h3>2. できるだけ分かりやすく伝える</h3>
+        <p>専門用語は必要な範囲にとどめ、身近な例えや具体例を使って説明します。専門用語を使う場合は、できるだけ先に平易な説明を添えます。</p>
+        <h3>3. 買うことだけを正解にしない</h3>
+        <p>商品やサービスを紹介する場合も、購入を急がせることを目的にしません。代用品で試す、今は買わない、利用をやめるといった選択肢も大切にします。</p>
+        <h3>4. 情報を見直す</h3>
+        <p>内容に誤りや古い情報が見つかった場合は、確認のうえ修正します。記事の内容は公開時点の情報に基づきます。</p>
+        <h2>広告・商品紹介について</h2>
+        <p>39では、運営費の一部をまかなうため、アフィリエイトプログラム等を利用して商品・サービスを紹介する場合があります。広告・アフィリエイトを含む記事やリンクには、その旨を分かる形で表示します。広告の有無によって、事実確認や編集方針を変えることはありません。</p>
+        <h2>運営について</h2>
+        <p>サイト名：39（さく）<br/>サイトURL：<a href="https://a0-ota.github.io/39./">https://a0-ota.github.io/39./</a></p>
+        <p>運営者への連絡先は、準備ができ次第このページに掲載します。</p>
+      </div>
+    </main>
+    <footer class="footer"><span>© 2027 39. SAKU</span><span><a href={`${base}privacy/`}>PRIVACY</a>　／　<a href={`${base}disclosure/`}>AD POLICY</a></span></footer>
+  </div>
 </BaseLayout>

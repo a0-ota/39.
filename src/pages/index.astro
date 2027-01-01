@@ -19,6 +19,6 @@ const articles = [
       <main><div class="section-head"><h2>新着記事</h2><span>RECENT ARTICLES</span></div><div class="article-list">{articles.map(a=><article class="article-card"><span class="tag">{a.category}</span><h3><a href={a.href}>{a.title}</a></h3><p>{a.desc}</p></article>)}</div><div class="section-head" style="margin-top:42px"><h2>FEATURE / PICK UP</h2><span>EDITOR'S PICKS</span></div><p class="note">気になるテーマを、調べて、比べて、試してみる。記事を少しずつ追加していきます。</p></main>
       <aside class="right" id="about"><div class="profile"><div class="profile-mark">39.</div><h3>ABOUT 39</h3><p>30代からの暮らし・趣味・仕事・学びをテーマに、調べたことや試したことを記録するメディアです。</p><a href={`${base}about/`}>このサイトについて ↗</a><h3>LINKS</h3><p>SNS・おすすめの本や道具などを、準備ができたものから掲載します。</p></div></aside>
     </div>
-    <footer class="footer"><span>© 2026 39. SAKU</span><span>30代から、暮らしを少しずつ面白く。</span></footer>
+    <footer class="footer"><span>© 2027 39. SAKU</span><span><a href={`${base}about/`}>ABOUT</a>　／　<a href={`${base}privacy/`}>PRIVACY</a>　／　<a href={`${base}disclosure/`}>AD POLICY</a></span></footer>
   </div>
 </BaseLayout>

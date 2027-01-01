@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/global.css';
+const base = import.meta.env.BASE_URL;
+---
+<BaseLayout title="広告・アフィリエイトについて｜39（さく）" description="39（さく）の広告掲載・アフィリエイトに関する方針。">
+  <div class="shell">
+    <header class="topbar"><a class="brand" href={base}>39<span>.</span><small>SAKU / LIFE EDITORIAL</small></a><nav class="nav"><a href={base}>HOME</a><a href={`${base}about/`}>ABOUT</a></nav></header>
+    <main class="article-wrap">
+      <a class="back" href={base}>← HOME</a>
+      <h1>広告・アフィリエイトについて</h1>
+      <div class="meta">制定日：2027年1月1日</div>
+      <article class="prose">
+        <p>39（さく）は、サイト運営に必要な費用をまかなうため、広告掲載やアフィリエイトプログラムを利用する場合があります。</p>
+        <h2>アフィリエイトプログラムについて</h2>
+        <p>当サイトの記事には、アフィリエイト広告（成果報酬型広告）を含む場合があります。記事内のリンクを経由して商品・サービスの購入や申込みが行われると、当サイトに紹介料が支払われることがあります。利用者の購入価格や契約条件が、当サイトの紹介料によって変わることはありません。</p>
+        <h2>広告・PR表記</h2>
+        <p>広告、アフィリエイト、商品提供、PR等を含む記事やリンクについては、記事内またはリンク付近に「広告」「PR」「アフィリエイト広告を利用しています」など、関係性が分かる表記を行います。</p>
+        <h2>商品・サービスの紹介方針</h2>
+        <ul>
+          <li>公式情報や確認可能な資料をできるだけ確認します。</li>
+          <li>実際に使用・体験していないものを、使用したかのように紹介しません。</li>
+          <li>メリットだけでなく、注意点や向いていない場合も可能な範囲で説明します。</li>
+          <li>広告の有無にかかわらず、読者にとって必要かどうかを基準に紹介します。</li>
+          <li>価格・仕様・提供条件は変更される可能性があるため、購入・申込み前に販売元の最新情報をご確認ください。</li>
+        </ul>
+        <h2>免責事項</h2>
+        <p>当サイトで紹介する商品・サービスの購入、契約、利用等は、利用者ご自身の判断と責任でお願いいたします。商品・サービスに関するお問い合わせは、各販売元・提供元へ直接ご確認ください。</p>
+        <h2>運営者</h2>
+        <p>サイト名：39（さく）<br/>サイトURL：<a href="https://a0-ota.github.io/39./">https://a0-ota.github.io/39./</a></p>
+      </article>
+    </main>
+    <footer class="footer"><span>© 2027 39. SAKU</span><span><a href={`${base}about/`}>ABOUT</a>　／　<a href={`${base}privacy/`}>PRIVACY</a></span></footer>
+  </div>
+</BaseLayout>
