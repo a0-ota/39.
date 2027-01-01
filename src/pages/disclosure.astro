@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import '../styles/global.css';
-const base = import.meta.env.BASE_URL;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <BaseLayout title="広告・アフィリエイトについて｜39（さく）" description="39（さく）の広告掲載・アフィリエイトに関する方針。">
   <div class="shell">

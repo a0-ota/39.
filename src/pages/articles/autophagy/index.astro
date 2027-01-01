@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import '../../../styles/global.css';
-const base = import.meta.env.BASE_URL;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <BaseLayout title="オートファジーとは？身体の中で起きている仕組みを調べてみた｜39" description="16時間断食という言葉を入口に、オートファジーの基本的な仕組みを初心者向けに解説します。">
   <div class="shell">
@@ -29,13 +29,13 @@ const base = import.meta.env.BASE_URL;
         <h3>③ 分解する場所と合体する</h3><p>オートファゴソームは、「リソソーム」と呼ばれる細胞小器官と融合します。リソソームには、タンパク質などを分解する酵素が含まれています。</p>
         <h3>④ 中身を分解して再利用する</h3><p>包み込まれたものは、リソソームの酵素によって細かく分解されます。例えば、タンパク質はアミノ酸などに分解され、新しいタンパク質を作る材料や、エネルギーを生み出すために利用されます。</p>
         <p>つまり、細胞の中では「包む・運ぶ・分解する・再利用する」という流れが起きているのです。</p>
-        <img class="diagram" src={`${base}images/autophagy-flow.png`} alt="オートファジーの基本的な流れを4段階で示した図解" />
+        <img class="diagram" src={`${base}/images/autophagy-flow.png`} alt="オートファジーの基本的な流れを4段階で示した図解" />
         <h2>3. 何を分解しているのか？</h2>
         <p>オートファジーが分解するものは、ひとつではありません。例えば、古くなったタンパク質、傷ついたミトコンドリア、タンパク質の塊、細胞の中に入り込んだ微生物などが対象になります。</p>
         <p>ミトコンドリアは、細胞の中でエネルギーを作る役割を持つ構造です。こうした細胞の中の部品も、状態に応じて分解・入れ替えの対象になります。</p>
         <p>また、オートファジーは、必ずしも不要なものだけを分解するわけではありません。栄養が不足したときには、細胞の内部の一部をまとめて分解し、材料を確保する働きもあります。</p>
         <p>つまり、傷んだものを選んで処理する場合もあれば、細胞内の材料をまとめて利用する場合もあるのです。</p>
-        <img class="diagram" src={`${base}images/autophagy-targets.png`} alt="オートファジーが分解対象とするものの例" />
+        <img class="diagram" src={`${base}/images/autophagy-targets.png`} alt="オートファジーが分解対象とするものの例" />
         <h2>4. なぜ、そんな仕組みが必要なのか？</h2>
         <p>私たちの身体は、必要なものを作るだけでなく、古くなったものを分解して入れ替えることでも維持されています。</p>
         <h3>細胞の維持</h3><p>古くなった成分や傷んだ細胞小器官を処理し、細胞内部の状態を保つことに関わっています。</p>
@@ -63,6 +63,6 @@ const base = import.meta.env.BASE_URL;
         <p>私たちの身体には、そんな精巧な仕組みが備わっているのです。</p>
       </article>
     </main>
-    <footer class="footer"><span>© 2026 39. SAKU</span><span>PREVIEW — NOT PUBLISHED</span></footer>
+    <footer class="footer"><span>© 2027 39. SAKU</span><span>39. SAKU</span></footer>
   </div>
 </BaseLayout>

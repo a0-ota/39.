@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import '../styles/global.css';
-const base = import.meta.env.BASE_URL;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const categories = ['LIFE','HOBBY','WORK','MONEY','LEARNING','EXPERIENCE'];
 const articles = [
   {category:'LIFE', title:'オートファジーとは？身体の中で起きている仕組みを調べてみた', desc:'16時間断食という言葉を入口に、細胞の中で起きている分解と再利用の仕組みを整理。', href:`${base}/articles/autophagy/`},
@@ -11,7 +11,7 @@ const articles = [
 ---
 <BaseLayout>
   <div class="shell">
-    <header class="topbar"><a class="brand" href={`${base}/`}>39<span>.</span><small>SAKU / LIFE EDITORIAL</small></a><nav class="nav"><a href="#articles">ARTICLES</a><a href="#about">ABOUT</a></nav></header>
+    <header class="topbar"><a class="brand" href={`${base}/`}>39<span>.</span><small>SAKU / LIFE EDITORIAL</small></a><nav class="nav"><a href={`${base}/#articles`}>ARTICLES</a><a href={`${base}/about/`}>ABOUT</a></nav></header>
     <section class="hero"><div class="eyebrow">A SMALL GUIDE TO A BETTER EVERYDAY</div><h1>30代から、暮らしを<br/>少しずつ面白く。</h1><p>暮らし、趣味、仕事、学び。気になったことを調べて、試して、自分なりの答えを見つける。39は、日々の選択を少し軽くするためのライフスタイルメディアです。</p></section>
     <section class="feature"><a class="feature-main" href={`${base}/articles/autophagy/`}><div><span class="tag">FEATURED ARTICLE / LIFE</span><h2>身体の中にも、材料を再利用する仕組みがある。</h2><p>オートファジーとは？身体の中で起きている仕組みを調べてみた</p></div><span class="tag">READ THE ARTICLE　↗</span></a><div class="feature-side"><div class="num">39.</div><div><h3>知ることから、暮らしを整える。</h3><p>必要以上に頑張らず、納得して選ぶための小さなリサーチと記録。</p></div></div></section>
     <div class="layout" id="articles">
