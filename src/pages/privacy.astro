@@ -5,9 +5,9 @@ const base = import.meta.env.BASE_URL;
 ---
 <BaseLayout title="プライバシーポリシー｜39（さく）" description="39（さく）の個人情報・プライバシーの取り扱いについて。">
   <div class="shell">
-    <header class="topbar"><a class="brand" href={base}>39<span>.</span><small>SAKU / LIFE EDITORIAL</small></a><nav class="nav"><a href={base}>HOME</a><a href={`${base}about/`}>ABOUT</a></nav></header>
+    <header class="topbar"><a class="brand" href={`${base}/`}>39<span>.</span><small>SAKU / LIFE EDITORIAL</small></a><nav class="nav"><a href={`${base}/`}>HOME</a><a href={`${base}/about/`}>ABOUT</a></nav></header>
     <main class="article-wrap">
-      <a class="back" href={base}>← HOME</a>
+      <a class="back" href={`${base}/`}>← HOME</a>
       <h1>プライバシーポリシー</h1>
       <div class="meta">制定日：2027年1月1日</div>
       <article class="prose">
@@ -31,6 +31,6 @@ const base = import.meta.env.BASE_URL;
         <p>サイト名：39（さく）<br/>サイトURL：<a href="https://a0-ota.github.io/39./">https://a0-ota.github.io/39./</a><br/>制定日：2027年1月1日</p>
       </article>
     </main>
-    <footer class="footer"><span>© 2027 39. SAKU</span><span><a href={`${base}about/`}>ABOUT</a>　／　<a href={`${base}disclosure/`}>AD POLICY</a></span></footer>
+    <footer class="footer"><span>© 2027 39. SAKU</span><span><a href={`${base}/about/`}>ABOUT</a>　／　<a href={`${base}/disclosure/`}>AD POLICY</a></span></footer>
   </div>
 </BaseLayout>
