@@ -1,3 +1,4 @@
+
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import '../styles/global.css';
@@ -5,32 +6,77 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <BaseLayout title="プライバシーポリシー｜39（さく）" description="39（さく）の個人情報・プライバシーの取り扱いについて。">
   <div class="shell">
-    <header class="topbar"><a class="brand" href={`${base}/`}>39<span>.</span><small>SAKU / LIFE EDITORIAL</small></a><nav class="nav"><a href={`${base}/`}>HOME</a><a href={`${base}/about/`}>ABOUT</a></nav></header>
+    <header class="topbar">
+      <a class="brand" href={`${base}/`}>39<span>.</span><small>SAKU / LIFE EDITORIAL</small></a>
+      <nav class="nav">
+        <a href={`${base}/`}>HOME</a>
+        <a href={`${base}/about/`}>ABOUT</a>
+      </nav>
+    </header>
+
     <main class="article-wrap">
       <a class="back" href={`${base}/`}>← HOME</a>
       <h1>プライバシーポリシー</h1>
-      <div class="meta">制定日：2027年1月1日</div>
+      <div class="meta">制定日：2027年1月1日 ／ 最終改定日：2027年1月2日</div>
+
       <article class="prose">
         <p>39（さく）（以下「当サイト」）は、当サイトの運営にあたり、利用者の情報を以下の方針に基づいて取り扱います。</p>
+
         <h2>1. 個人情報の利用目的</h2>
         <p>当サイトでは、現時点で独自のお問い合わせフォームや会員登録機能を設置していません。将来、問い合わせ等を通じて氏名・メールアドレスなどの情報を取得する場合は、問い合わせへの回答や必要な連絡のために利用し、本人の同意なく目的外で利用しません。</p>
+
         <h2>2. 個人情報の第三者提供</h2>
-        <p>法令に基づく場合などを除き、本人の同意なく個人情報を第三者に提供しません。</p>
+        <p>法令に基づく場合などを除き、本人の同意なく個人情報を第三者に提供しません。ただし、アクセス解析サービス等の外部サービスを利用する際には、各サービスの仕組みに応じて情報が提供・処理される場合があります。</p>
+
         <h2>3. アクセス情報・Cookieについて</h2>
         <p>当サイトはGitHub Pagesを利用して公開しています。サイトの配信に伴い、ホスティング事業者側でアクセス時の技術情報が取り扱われる場合があります。取り扱いの詳細は、GitHubのプライバシー関連ポリシーをご確認ください。</p>
-        <p>当サイト独自のアクセス解析ツールや広告配信Cookieを現在設置しているものではありません。将来、アクセス解析・広告サービスを導入する場合は、利用するサービスやCookie等の取り扱いについて本ページを更新します。</p>
+
+        <h3>Google Analytics 4（GA4）について</h3>
+        <p>当サイトでは、サイトの利用状況を把握し、コンテンツやサイト運営の改善に役立てるため、Googleが提供するアクセス解析ツール「Google Analytics 4（GA4）」を利用しています。</p>
+
+        <p>Google Analytics 4は、Cookieや類似の技術を使用して、サイトの利用状況に関する情報を収集します。収集される情報には、閲覧したページ、閲覧日時、参照元、ブラウザやデバイスに関する情報、サイト内での操作状況などが含まれる場合があります。</p>
+
+        <p>これらの情報はGoogle LLCに送信され、Googleの定めるプライバシーポリシー等に基づいて処理されます。当サイトでは、個人を直接特定する目的でこれらの情報を利用しません。</p>
+
+        <p>Google Analytics 4による情報収集を希望しない場合は、ブラウザのCookie設定を変更する方法や、Googleが提供するオプトアウト用ブラウザアドオンを利用する方法があります。</p>
+
+        <p>詳しくは、以下をご確認ください。</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Googleプライバシーポリシー</a></li>
+          <li><a href="https://support.google.com/analytics/answer/6004245?hl=ja" target="_blank" rel="noopener noreferrer">Google Analyticsのデータ保護について</a></li>
+          <li><a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener noreferrer">Google Analyticsオプトアウトアドオン</a></li>
+        </ul>
+
         <h2>4. アフィリエイトプログラムについて</h2>
-        <p>当サイトは、商品・サービスを紹介するためにアフィリエイトプログラムを利用する場合があります。リンク先の事業者が、商品購入・申込み等の際に利用者情報を取得することがあります。情報の取り扱いは各事業者のプライバシーポリシーをご確認ください。</p>
+        <p>当サイトは、商品・サービスを紹介するためにアフィリエイトプログラムを利用しています。A8.net、楽天アフィリエイト等の広告サービスを通じて商品・サービスを紹介する場合があります。</p>
+
+        <p>リンク先の事業者が、商品購入・申込み等の際にCookieなどを利用して情報を取得することがあります。情報の取り扱いは各事業者のプライバシーポリシーをご確認ください。</p>
+
         <h2>5. 免責事項</h2>
         <p>当サイトでは、掲載情報の正確性・最新性に努めますが、その内容を保証するものではありません。当サイトの情報を利用したことによって生じた損害等について、当サイトは責任を負いかねます。商品・サービスの購入や利用は、リンク先の事業者が提示する条件をご自身で確認のうえ判断してください。</p>
+
         <h2>6. 著作権について</h2>
         <p>当サイトに掲載している文章・画像等の著作物を、権利者の許可なく転載・複製することを禁止します。引用する場合は、著作権法上認められる範囲で、出典を明記してください。</p>
+
         <h2>7. ポリシーの変更</h2>
-        <p>法令やサイト運営方針の変更等に応じて、本ポリシーを予告なく改定する場合があります。変更後の内容は当ページに掲載した時点から適用します。</p>
+        <p>法令やサイト運営方針の変更等に応じて、本ポリシーを改定する場合があります。変更後の内容は当ページに掲載した時点から適用します。</p>
+
         <h2>8. 運営者</h2>
-        <p>サイト名：39（さく）<br/>サイトURL：<a href="https://a0-ota.github.io/39./">https://a0-ota.github.io/39./</a><br/>制定日：2027年1月1日</p>
+        <p>
+          サイト名：39（さく）<br/>
+          サイトURL：<a href="https://a0-ota.github.io/39./">https://a0-ota.github.io/39./</a><br/>
+          制定日：2027年1月1日<br/>
+          最終改定日：2027年1月2日
+        </p>
       </article>
     </main>
-    <footer class="footer"><span>© 2027 39. SAKU</span><span><a href={`${base}/about/`}>ABOUT</a>　／　<a href={`${base}/disclosure/`}>AD POLICY</a></span></footer>
+
+    <footer class="footer">
+      <span>© 2027 39. SAKU</span>
+      <span>
+        <a href={`${base}/about/`}>ABOUT</a>　／　
+        <a href={`${base}/disclosure/`}>AD POLICY</a>
+      </span>
+    </footer>
   </div>
 </BaseLayout>
