@@ -1,3 +1,4 @@
+
 ---
 const { title = '39（さく）｜30代から、暮らしを少しずつ面白く。', description = '30代からの暮らし、趣味、仕事、学びを、自分のペースで。' } = Astro.props;
 ---
@@ -9,6 +10,20 @@ const { title = '39（さく）｜30代から、暮らしを少しずつ面白�
     <meta name="description" content={description} />
     <meta name="theme-color" content="#f7f6f2" />
     <title>{title}</title>
+
+    <!-- Google Analytics 4 -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-SBRC5T045P"
+      is:inline
+    ></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){window.dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-SBRC5T045P');
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
